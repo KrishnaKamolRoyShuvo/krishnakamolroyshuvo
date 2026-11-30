@@ -6,6 +6,7 @@
 <img src="assets/banner.svg" alt="Krishna Kamol Roy Shuvo - Software Engineer" width="100%" />
 
 <br/>
+<br/>
 
 <img src="assets/facts.svg" alt="Dhaka, Bangladesh. BSc CSE, IUBAT 2026. .NET, Node, Full-Stack. Open to full-time roles." width="880" />
 
