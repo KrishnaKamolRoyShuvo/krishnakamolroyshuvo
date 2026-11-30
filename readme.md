@@ -5,23 +5,27 @@
 
 <img src="assets/banner.svg" alt="Krishna Kamol Roy Shuvo - Software Engineer" width="100%" />
 
-<br/><br/>
 
+<img src="assets/facts.svg" alt="Dhaka, Bangladesh. BSc CSE, IUBAT 2026. .NET, Node, Full-Stack. Open to full-time roles." width="880" />
+
+
+<img src="assets/stats.svg" alt="Snapshot: 21 public repositories, 30+ client websites, 1 Springer paper, 6 month industry internship" width="880" />
+<br/>
 <a href="mailto:kk.roy.shuvo@gmail.com"><img src="assets/btn-email.svg" alt="Email" height="50" /></a>&nbsp;
 <a href="https://www.linkedin.com/in/krishna-kamol-royshuvo"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="50" /></a>&nbsp;
 <a href="https://krishnakamolroyshuvo.github.io/Portfolio/"><img src="assets/btn-portfolio.svg" alt="Portfolio" height="50" /></a>&nbsp;
 <a href="https://krishnakamolroyshuvo.github.io/Portfolio/Krishna_Kamol_Roy_Shuvo_CV.pdf"><img src="assets/btn-cv.svg" alt="Download CV" height="50" /></a>
 
-<br/><br/>
 
-<img src="assets/facts.svg" alt="Dhaka, Bangladesh. BSc CSE, IUBAT 2026. .NET, Node, Full-Stack. Open to full-time roles." width="880" />
 
-<br/><br/>
 
-<img src="assets/stats.svg" alt="Snapshot: 21 public repositories, 30+ client websites, 1 Springer paper, 6 month industry internship" width="880" />
+
+
 
 </div>
 
+<br/>
+<br/>
 <!-- ... Keep About, Featured Projects, Research & Thesis, Tech Stack, and Journey here ... -->
 
 <div align="center"><img src="assets/h-about.svg" alt="About Me" width="880" /></div>
@@ -40,7 +44,7 @@ I also do machine learning research. I co-authored a paper published by **Spring
 
 <div align="center"><img src="assets/h-projects.svg" alt="Featured Projects" width="880" /></div>
 
-<br/>
+
 
 <table align="center">
 <tr>
@@ -55,17 +59,12 @@ I also do machine learning research. I co-authored a paper published by **Spring
 
 <br/>
 
-<div align="center"><img src="assets/h-stack.svg" alt="Tech Stack" width="880" /></div>
-
-<br/>
-
-<div align="center"><img src="assets/tech-stack.svg" alt="Languages, frameworks, databases, integrations and tools I use" width="880" /></div>
-
-<br/>
-
 <div align="center"><img src="assets/h-research.svg" alt="Research and Thesis" width="880" /></div>
 
-<br/>
+
+
+
+
 
 <table align="center">
 <tr>
@@ -73,12 +72,20 @@ I also do machine learning research. I co-authored a paper published by **Spring
 <td align="center" valign="top"><a href="https://krishnakamolroyshuvo.github.io/Portfolio/#research"><img src="assets/card-bsl.svg" alt="Bangla Sign Language Detection thesis" width="430" /></a><br/><a href="https://krishnakamolroyshuvo.github.io/Portfolio/#research"><b>Details</b></a></td>
 </tr>
 </table>
+<br/>
+
+<div align="center"><img src="assets/h-stack.svg" alt="Tech Stack" width="880" /></div>
+
+
+<div align="center"><img src="assets/tech-stack.svg" alt="Languages, frameworks, databases, integrations and tools I use" width="880" /></div>
+
+<br/>
 
 <br/>
 
 <div align="center"><img src="assets/h-journey.svg" alt="Journey" width="880" /></div>
 
-<br/>
+
 
 | When | What I did |
 | :--- | :--- |
@@ -92,7 +99,6 @@ I also do machine learning research. I co-authored a paper published by **Spring
 <!-- 7. CONNECT (Clean sign-off + Template Creator CTA — no repeated buttons) -->
 <div align="center"><img src="assets/h-connect.svg" alt="Let's Connect" width="880" /></div>
 
-<br/>
 
 <div align="center">
 
@@ -100,12 +106,13 @@ Open to **full-time Software Engineer roles** (`.NET`, `Node.js`, or Full-Stack)
 Reach out at **[kk.roy.shuvo@gmail.com](mailto:kk.roy.shuvo@gmail.com)** &nbsp;·&nbsp; **[LinkedIn ↗](https://www.linkedin.com/in/krishna-kamol-royshuvo)** &nbsp;·&nbsp; **[Back to top ↑](#top)**
 
 <br/>
+<br/>
 
 <a href="https://krishnakamolroyshuvo.github.io/readme-studio/">
   <img src="assets/gemini-svg.svg" alt="Like this profile? Create yours free" height="58" />
 </a>
 
-<br/><br/>
+<br/>
 
 <img src="assets/footer.svg" alt="Thanks for stopping by" width="100%" />
 
