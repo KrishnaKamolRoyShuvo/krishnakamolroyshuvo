@@ -1,54 +1,112 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Krishna Kamol Roy Shuvo</h1>
+<a id="top"></a>
 
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
-
-## 📌 About Me
-- 💡 <em><em>✏️ A sentence about you and what you do.</em></em>
-
-## 📊 GitHub Stats & Trophies
-<p align="center">
-  <!-- <img src="https://www.gitskins.com/api/section/stats?username=krishnakamolroyshuvo&theme=github-dark&mode=dark" alt="krishnakamolroyshuvo's GitHub Stats" width="49%" /> -->
-  <img src="https://streak-stats.demolab.com/?user=krishnakamolroyshuvo&theme=nightowl&hide_border=true&cache_seconds=86400" alt="krishnakamolroyshuvo's GitHub Streak"  />
-</p>
-
-<!-- <p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=krishnakamolroyshuvo&theme=github-dark&mode=dark" alt="Top Languages" />
-</p> -->
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=krishnakamolroyshuvo&theme=github-dark&mode=dark" alt="Krishna Kamol Roy Shuvo's GitHub Trophies" />
-</p>
-<p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=krishnakamolroyshuvo&theme=github-dark&mode=dark" alt="krishnakamolroyshuvo's Activity Graph" />
-</p>
-
-## 🛠️ Languages & Tools
-
-> ## Programming Languages
-<p align="center">  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> </p>
-
-> ## Frontend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Backend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Database
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## DevOps & Cloud
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Tools
-<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> </p>
-
-## 🔗 Connect with Me
-<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=jyotirmaybiswas.workspace@gmail.com&amp;su=Connecting%20with%20Krishna%20Kamol%20Roy%20Shuvo" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
-
-
+<!-- 1. HERO (Primary Action Dock stays here) -->
 <div align="center">
-  <!---->
+
+<img src="assets/banner.svg" alt="Krishna Kamol Roy Shuvo - Software Engineer" width="100%" />
+
+<br/><br/>
+
+<a href="mailto:kk.roy.shuvo@gmail.com"><img src="assets/btn-email.svg" alt="Email" height="50" /></a>&nbsp;
+<a href="https://www.linkedin.com/in/krishna-kamol-royshuvo"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="50" /></a>&nbsp;
+<a href="https://krishnakamolroyshuvo.github.io/Portfolio/"><img src="assets/btn-portfolio.svg" alt="Portfolio" height="50" /></a>&nbsp;
+<a href="https://krishnakamolroyshuvo.github.io/Portfolio/Krishna_Kamol_Roy_Shuvo_CV.pdf"><img src="assets/btn-cv.svg" alt="Download CV" height="50" /></a>
+
+<br/><br/>
+
+<img src="assets/facts.svg" alt="Dhaka, Bangladesh. BSc CSE, IUBAT 2026. .NET, Node, Full-Stack. Open to full-time roles." width="880" />
+
+<br/><br/>
+
+<img src="assets/stats.svg" alt="Snapshot: 21 public repositories, 30+ client websites, 1 Springer paper, 6 month industry internship" width="880" />
+
 </div>
 
-<p align="center"><sub>Krishna Kamol Roy Shuvo</sub></p>
+<!-- ... Keep About, Featured Projects, Research & Thesis, Tech Stack, and Journey here ... -->
 
-<p align="center"><sub>Krishna Kamol Roy Shuvo · <a href="https://www.gitskins.com/readme-generator?template=community-data-science-5h56">Data Science</a> template by <a href="https://www.gitskins.com/creators/Jyotirmay-ai">@Jyotirmay-ai</a> · generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
+<div align="center"><img src="assets/h-about.svg" alt="About Me" width="880" /></div>
+
+<br/>
+
+Hi, I'm **Krishna**, a software engineer from Dhaka, Bangladesh.
+
+I build full-stack web apps with **ASP.NET Core** and the **MERN stack**. I enjoy projects with real-time features, maps and payments. I just finished my CSE degree at IUBAT (2026). During my internship at FeroTech Ltd., I designed and built a complete job marketplace on my own.
+
+I also do machine learning research. I co-authored a paper published by **Springer** (ICACCP 2025), and my thesis was on Bangla Sign Language detection.
+
+**I'm open to full-time roles:** Software Engineer, Backend (.NET / Node) and Full-Stack.
+
+<br/>
+
+<div align="center"><img src="assets/h-projects.svg" alt="Featured Projects" width="880" /></div>
+
+<br/>
+
+<table align="center">
+<tr>
+<td align="center" valign="top"><a href="https://github.com/KrishnaKamolRoyShuvo/MicroShift"><img src="assets/card-microshift.svg" alt="MicroShift" width="430" /></a><br/><a href="https://github.com/KrishnaKamolRoyShuvo/MicroShift"><b>Code</b></a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://microshift.onrender.com"><b>Live demo</b></a></td>
+<td align="center" valign="top"><a href="https://github.com/KrishnaKamolRoyShuvo/School-Management-System"><img src="assets/card-school.svg" alt="School Management System" width="430" /></a><br/><a href="https://github.com/KrishnaKamolRoyShuvo/School-Management-System"><b>Code</b></a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://school-admission-6bz8.onrender.com"><b>Live demo</b></a></td>
+</tr>
+<tr>
+<td align="center" valign="top"><a href="https://github.com/KrishnaKamolRoyShuvo/Car-Parking-Management-System-ERP"><img src="assets/card-parking.svg" alt="Car Parking Platform" width="430" /></a><br/><a href="https://github.com/KrishnaKamolRoyShuvo/Car-Parking-Management-System-ERP"><b>Code</b></a></td>
+<td align="center" valign="top"><a href="https://github.com/KrishnaKamolRoyShuvo/AI-Powered-Document-Intelligence-System"><img src="assets/card-docai.svg" alt="AI-Powered Document Intelligence System" width="430" /></a><br/><a href="https://github.com/KrishnaKamolRoyShuvo/AI-Powered-Document-Intelligence-System"><b>Code</b></a></td>
+</tr>
+</table>
+
+<br/>
+
+<div align="center"><img src="assets/h-stack.svg" alt="Tech Stack" width="880" /></div>
+
+<br/>
+
+<div align="center"><img src="assets/tech-stack.svg" alt="Languages, frameworks, databases, integrations and tools I use" width="880" /></div>
+
+<br/>
+
+<div align="center"><img src="assets/h-research.svg" alt="Research and Thesis" width="880" /></div>
+
+<br/>
+
+<table align="center">
+<tr>
+<td align="center" valign="top"><a href="https://doi.org/10.1007/978-3-032-13555-1_34"><img src="assets/card-fakenews.svg" alt="Fake News Detection Benchmark, Springer ICACCP 2025" width="430" /></a><br/><a href="https://doi.org/10.1007/978-3-032-13555-1_34"><b>Read the paper</b></a></td>
+<td align="center" valign="top"><a href="https://krishnakamolroyshuvo.github.io/Portfolio/#research"><img src="assets/card-bsl.svg" alt="Bangla Sign Language Detection thesis" width="430" /></a><br/><a href="https://krishnakamolroyshuvo.github.io/Portfolio/#research"><b>Details</b></a></td>
+</tr>
+</table>
+
+<br/>
+
+<div align="center"><img src="assets/h-journey.svg" alt="Journey" width="880" /></div>
+
+<br/>
+
+| When | What I did |
+| :--- | :--- |
+| **Dec 2025 - May 2026** | **Software Developer Intern, FeroTech Ltd.**<br/>Built a full-stack job marketplace with ASP.NET Core, Stripe escrow, SignalR, Leaflet and EXIF checks. Also worked on LAN/Wi-Fi, DNS/DHCP and server debugging. |
+| **Oct 2024 - Dec 2025** | **Freelance Web Designer & Developer**<br/>Delivered 30+ responsive websites for clients in agency, logistics, medical and restaurant fields. Designed in Figma, built mostly with WordPress and MERN. |
+| **2026** | **Completed BSc in Computer Science & Engineering, IUBAT**<br/>Focus on algorithms, databases, networks, software engineering and machine learning. |
+
+<br/>
+
+
+<!-- 7. CONNECT (Clean sign-off + Template Creator CTA — no repeated buttons) -->
+<div align="center"><img src="assets/h-connect.svg" alt="Let's Connect" width="880" /></div>
+
+<br/>
+
+<div align="center">
+
+Open to **full-time Software Engineer roles** (`.NET`, `Node.js`, or Full-Stack).<br/>
+Reach out at **[kk.roy.shuvo@gmail.com](mailto:kk.roy.shuvo@gmail.com)** &nbsp;·&nbsp; **[LinkedIn ↗](https://www.linkedin.com/in/krishna-kamol-royshuvo)** &nbsp;·&nbsp; **[Back to top ↑](#top)**
+
+<br/>
+
+<a href="https://krishnakamolroyshuvo.github.io/readme-studio/">
+  <img src="assets/gemini-svg.svg" alt="Like this profile? Create yours free" height="58" />
+</a>
+
+<br/><br/>
+
+<img src="assets/footer.svg" alt="Thanks for stopping by" width="100%" />
+
+</div>

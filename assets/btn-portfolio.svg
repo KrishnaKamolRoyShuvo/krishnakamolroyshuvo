@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="176" height="52" viewBox="0 0 176 52" role="img" aria-label="Portfolio">
+<defs><linearGradient id="a" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#34d399"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs>
+<rect x="1" y="1" width="174" height="50" rx="25" fill="#0e1324" stroke="#2a3360"/>
+<rect x="1" y="1" width="174" height="50" rx="25" fill="none" stroke="url(#a)" stroke-width="1.6" opacity="0.4"><animate attributeName="opacity" values="0.25;0.95;0.25" dur="3s" repeatCount="indefinite"/></rect>
+<circle cx="28" cy="26" r="15" fill="url(#a)" fill-opacity="0.16"/>
+<svg x="19" y="17" width="18" height="18" viewBox="0 0 512 512" preserveAspectRatio="xMidYMid meet"><path d="M351.9 280H161c2.9 64.5 17.2 123.9 37.5 167.4 11.4 24.5 23.7 41.8 35.1 52.4 11.2 10.5 18.9 12.2 22.9 12.2s11.7-1.7 22.9-12.2c11.4-10.6 23.7-28 35.1-52.4 20.3-43.5 34.6-102.9 37.5-167.4zm-191-48h190.9c-2.8-64.5-17.1-123.9-37.4-167.4-11.4-24.4-23.7-41.8-35.1-52.4C268.1 1.7 260.4 0 256.4 0s-11.7 1.7-22.9 12.2c-11.4 10.6-23.7 28-35.1 52.4-20.3 43.5-34.6 102.9-37.5 167.4m-48 0c3.5-85.6 25.6-165.1 57.9-217.3C78.7 47.3 10.9 131.2 1.5 232zM1.5 280c9.4 100.8 77.2 184.7 169.3 217.3-32.3-52.2-54.4-131.7-57.9-217.3zm398.4 0c-3.5 85.6-25.6 165.1-57.9 217.3 92.1-32.7 159.9-116.5 169.3-217.3zm111.4-48C501.9 131.2 434.1 47.3 342 14.7c32.3 52.2 54.4 131.7 57.9 217.3z" fill="#34d399"/></svg>
+<text x="52" y="31" font-family="Segoe UI, Inter, -apple-system, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#eef1ff">Portfolio</text>
+</svg>

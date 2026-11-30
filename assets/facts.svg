@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="44" viewBox="0 0 880 44" role="img" aria-label="Quick facts"><rect x="16" y="3" width="168" height="38" rx="19" fill="#0e1324" stroke="#2a3360"/>
+<circle cx="36" cy="22" r="4.5" fill="#22d3ee"><animate attributeName="opacity" values="1;0.35;1" dur="2.4s" begin="0.0s" repeatCount="indefinite"/></circle>
+<text x="48" y="27" font-family="Segoe UI, Inter, -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#dfe5ff">Dhaka, Bangladesh</text><rect x="197" y="3" width="183" height="38" rx="19" fill="#0e1324" stroke="#2a3360"/>
+<circle cx="217" cy="22" r="4.5" fill="#a78bfa"><animate attributeName="opacity" values="1;0.35;1" dur="2.4s" begin="0.4s" repeatCount="indefinite"/></circle>
+<text x="229" y="27" font-family="Segoe UI, Inter, -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#dfe5ff">BSc CSE, IUBAT 2026</text><rect x="391" y="3" width="248" height="38" rx="19" fill="#0e1324" stroke="#2a3360"/>
+<circle cx="411" cy="22" r="4.5" fill="#f472b6"><animate attributeName="opacity" values="1;0.35;1" dur="2.4s" begin="0.8s" repeatCount="indefinite"/></circle>
+<text x="423" y="27" font-family="Segoe UI, Inter, -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#dfe5ff">.NET  ·  Node  ·  Full-Stack</text><rect x="652" y="3" width="212" height="38" rx="19" fill="#0e1324" stroke="#2a3360"/>
+<circle cx="672" cy="22" r="4.5" fill="#34d399"><animate attributeName="opacity" values="1;0.35;1" dur="2.4s" begin="1.2000000000000002s" repeatCount="indefinite"/></circle>
+<text x="684" y="27" font-family="Segoe UI, Inter, -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#dfe5ff">Open to full-time roles</text></svg>
