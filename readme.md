@@ -5,6 +5,7 @@
 
 <img src="assets/banner.svg" alt="Krishna Kamol Roy Shuvo - Software Engineer" width="100%" />
 
+<br/>
 
 <img src="assets/facts.svg" alt="Dhaka, Bangladesh. BSc CSE, IUBAT 2026. .NET, Node, Full-Stack. Open to full-time roles." width="880" />
 
@@ -40,9 +41,10 @@ I also do machine learning research. I co-authored a paper published by **Spring
 
 **I'm open to full-time roles:** Software Engineer, Backend (.NET / Node) and Full-Stack.
 
-<br/>
+<br/><br/>
 
 <div align="center"><img src="assets/h-projects.svg" alt="Featured Projects" width="880" /></div>
+<br/>
 
 
 
@@ -57,10 +59,12 @@ I also do machine learning research. I co-authored a paper published by **Spring
 </tr>
 </table>
 
-<br/>
+<br/><br/>
+
 
 <div align="center"><img src="assets/h-research.svg" alt="Research and Thesis" width="880" /></div>
 
+<br/>
 
 
 
@@ -73,19 +77,22 @@ I also do machine learning research. I co-authored a paper published by **Spring
 </tr>
 </table>
 <br/>
+<br/><br/>
 
 <div align="center"><img src="assets/h-stack.svg" alt="Tech Stack" width="880" /></div>
+<br/>
 
 
 <div align="center"><img src="assets/tech-stack.svg" alt="Languages, frameworks, databases, integrations and tools I use" width="880" /></div>
 
 <br/>
-
+<br/>
 <br/>
 
 <div align="center"><img src="assets/h-journey.svg" alt="Journey" width="880" /></div>
 
 
+<br/>
 
 | When | What I did |
 | :--- | :--- |
@@ -94,11 +101,14 @@ I also do machine learning research. I co-authored a paper published by **Spring
 | **2026** | **Completed BSc in Computer Science & Engineering, IUBAT**<br/>Focus on algorithms, databases, networks, software engineering and machine learning. |
 
 <br/>
+<br/>
+
 
 
 <!-- 7. CONNECT (Clean sign-off + Template Creator CTA — no repeated buttons) -->
 <div align="center"><img src="assets/h-connect.svg" alt="Let's Connect" width="880" /></div>
 
+<br/>
 
 <div align="center">
 
