@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 264" width="880" height="264" role="img" aria-label="About Krishna Kamol Roy Shuvo">
+  <defs>
+    
+    <filter id="glow-blur" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="46" />
+    </filter>
+    <linearGradient id="glass-fill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" stop-opacity="0.52" />
+      <stop offset="50%" stop-color="#0f172a" stop-opacity="0.68" />
+      <stop offset="100%" stop-color="#0b1120" stop-opacity="0.78" />
+    </linearGradient>
+    <linearGradient id="glass-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.22" />
+      <stop offset="35%" stop-color="#38bdf8" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.06" />
+    </linearGradient>
+    <linearGradient id="top-highlight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
+      <stop offset="25%" stop-color="#38bdf8" stop-opacity="0.45" />
+      <stop offset="75%" stop-color="#818cf8" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+
+    <clipPath id="clip-about"><rect x="1" y="1" width="878" height="262" rx="18" /></clipPath>
+    <style>
+      .kicker { font: 700 11.5px -apple-system,Segoe UI,Roboto,sans-serif; letter-spacing: 1.6px; fill: #38bdf8; }
+      .lead   { font: 700 18px -apple-system,Segoe UI,Roboto,sans-serif; fill: #f8fafc; }
+      .body   { font: 400 14.5px -apple-system,Segoe UI,Roboto,sans-serif; fill: #cbd5e1; }
+      .hi     { font-weight: 700; fill: #f8fafc; }
+      .pill   { font: 600 12.5px -apple-system,Segoe UI,Roboto,sans-serif; fill: #86efac; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#clip-about)">
+    <!-- Soft blurred ambient orbs behind the glass -->
+    <circle cx="130" cy="40" r="110" fill="#38bdf8" fill-opacity="0.22" filter="url(#glow-blur)" />
+    <circle cx="770" cy="230" r="125" fill="#818cf8" fill-opacity="0.20" filter="url(#glow-blur)" />
+
+    <!-- Frosted glass pane -->
+    <rect x="1" y="1" width="878" height="262" rx="18" fill="url(#glass-fill)" />
+    <rect x="1" y="1" width="878" height="1.5" fill="url(#top-highlight)" />
+
+    <!-- Content -->
+    <text x="36" y="38" class="kicker">ABOUT ME</text>
+    <text x="36" y="72" class="lead">Hi, I'm Krishna — a software engineer based in Dhaka, Bangladesh.</text>
+
+    <text x="36" y="106" class="body">I build full-stack web apps with <tspan class="hi">ASP.NET Core</tspan> and the <tspan class="hi">MERN stack</tspan>, focusing on real-time</text>
+    <text x="36" y="128" class="body">workflows, maps, and payment systems. Fresh <tspan class="hi">BSc CSE (IUBAT, 2026)</tspan> graduate — independently</text>
+    <text x="36" y="150" class="body">designed and shipped a full job marketplace during my internship at <tspan class="hi">FeroTech Ltd.</tspan></text>
+
+    <text x="36" y="184" class="body">I also conduct applied ML research: co-authored a <tspan class="hi">Springer (ICACCP 2025)</tspan> benchmark paper</text>
+    <text x="36" y="206" class="body">and completed my undergraduate thesis on <tspan class="hi">Bangla Sign Language detection</tspan>.</text>
+
+    <!-- Frosted status bar -->
+    <rect x="36" y="222" width="540" height="26" rx="13" fill="#22c55e" fill-opacity="0.10" stroke="#22c55e" stroke-opacity="0.32" />
+    <circle cx="52" cy="235" r="3.5" fill="#22c55e" />
+    <text x="64" y="239.2" class="pill">Open to full-time roles: Software Engineer · Backend (.NET / Node) · Full-Stack</text>
+  </g>
+
+  <rect x="1" y="1" width="878" height="262" rx="18" fill="none" stroke="url(#glass-border)" stroke-width="1.2" />
+</svg>

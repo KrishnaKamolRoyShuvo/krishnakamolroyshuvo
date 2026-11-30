@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 318" width="880" height="318" role="img" aria-label="Experience and Education Timeline">
+  <defs>
+    
+    <filter id="glow-blur" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="46" />
+    </filter>
+    <linearGradient id="glass-fill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" stop-opacity="0.52" />
+      <stop offset="50%" stop-color="#0f172a" stop-opacity="0.68" />
+      <stop offset="100%" stop-color="#0b1120" stop-opacity="0.78" />
+    </linearGradient>
+    <linearGradient id="glass-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.22" />
+      <stop offset="35%" stop-color="#38bdf8" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.06" />
+    </linearGradient>
+    <linearGradient id="top-highlight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
+      <stop offset="25%" stop-color="#38bdf8" stop-opacity="0.45" />
+      <stop offset="75%" stop-color="#818cf8" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+
+    <clipPath id="clip-journey"><rect x="1" y="1" width="878" height="316" rx="18" /></clipPath>
+    <style>
+      .kicker { font: 700 11.5px -apple-system,Segoe UI,Roboto,sans-serif; letter-spacing: 1.6px; fill: #38bdf8; }
+      .date   { font: 600 12.5px ui-monospace,SFMono-Regular,Consolas,monospace; fill: #7dd3fc; }
+      .role   { font: 700 15.5px -apple-system,Segoe UI,Roboto,sans-serif; fill: #f8fafc; }
+      .desc   { font: 400 13.5px -apple-system,Segoe UI,Roboto,sans-serif; fill: #cbd5e1; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#clip-journey)">
+    <!-- Soft blurred ambient orbs -->
+    <circle cx="740" cy="55" r="120" fill="#38bdf8" fill-opacity="0.20" filter="url(#glow-blur)" />
+    <circle cx="140" cy="285" r="115" fill="#6366f1" fill-opacity="0.22" filter="url(#glow-blur)" />
+
+    <!-- Frosted glass pane -->
+    <rect x="1" y="1" width="878" height="316" rx="18" fill="url(#glass-fill)" />
+    <rect x="1" y="1" width="878" height="1.5" fill="url(#top-highlight)" />
+
+    <text x="36" y="38" class="kicker">JOURNEY</text>
+
+    <!-- Vertical timeline rail -->
+    <line x1="216" y1="68" x2="216" y2="274" stroke="#38bdf8" stroke-opacity="0.28" stroke-width="2" />
+
+    <!-- Item 1 -->
+    <text x="36" y="76" class="date">Dec 2025 – May 2026</text>
+    <circle cx="216" cy="72" r="5" fill="#38bdf8" />
+    <text x="242" y="76" class="role">Software Developer Intern — FeroTech Ltd.</text>
+    <text x="242" y="98" class="desc">Built a full-stack job marketplace with ASP.NET Core, Stripe escrow, SignalR,</text>
+    <text x="242" y="117" class="desc">Leaflet &amp; EXIF checks. Handled LAN/Wi-Fi, DNS/DHCP, and server debugging.</text>
+
+    <line x1="242" y1="138" x2="844" y2="138" stroke="#ffffff" stroke-opacity="0.07" />
+
+    <!-- Item 2 -->
+    <text x="36" y="168" class="date">Oct 2024 – Dec 2025</text>
+    <circle cx="216" cy="164" r="5" fill="#818cf8" />
+    <text x="242" y="168" class="role">Freelance Web Designer &amp; Developer</text>
+    <text x="242" y="190" class="desc">Delivered 30+ responsive websites across agency, logistics, medical &amp; restaurant</text>
+    <text x="242" y="209" class="desc">clients — designed in Figma and built with WordPress and MERN.</text>
+
+    <line x1="242" y1="230" x2="844" y2="230" stroke="#ffffff" stroke-opacity="0.07" />
+
+    <!-- Item 3 -->
+    <text x="36" y="260" class="date">Completed 2026</text>
+    <circle cx="216" cy="256" r="5" fill="#22c55e" />
+    <text x="242" y="260" class="role">BSc in Computer Science &amp; Engineering — IUBAT</text>
+    <text x="242" y="282" class="desc">Focused on algorithms, databases, computer networks, software engineering &amp; ML.</text>
+  </g>
+
+  <rect x="1" y="1" width="878" height="316" rx="18" fill="none" stroke="url(#glass-border)" stroke-width="1.2" />
+</svg>
