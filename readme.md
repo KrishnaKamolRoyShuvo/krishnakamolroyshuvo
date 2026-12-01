@@ -76,14 +76,14 @@ I also do machine learning research. I co-authored a paper published by **Spring
 </tr>
 </table>
 <br/>
-
+<br/>
 <div align="center"><img src="assets/h-stack.svg" alt="Tech Stack" width="880" /></div>
 
 <br/>
 <div align="center"><img src="assets/tech-stack.svg" alt="Languages, frameworks, databases, integrations and tools I use" width="880" /></div>
 
 <br/>
-
+<br/>
 <br/>
 
 <div align="center"><img src="assets/h-journey.svg" alt="Journey" width="880" /></div>
@@ -97,12 +97,11 @@ I also do machine learning research. I co-authored a paper published by **Spring
 | **2026** | **Completed BSc in Computer Science & Engineering, IUBAT**<br/>Focus on algorithms, databases, networks, software engineering and machine learning. |
 
 <br/>
-
+<br/><br/>
 
 <!-- 7. CONNECT (Clean sign-off + Template Creator CTA — no repeated buttons) -->
 <div align="center"><img src="assets/h-connect.svg" alt="Let's Connect" width="880" /></div>
 <br/>
-
 <div align="center">
 
 Open to **full-time Software Engineer roles** (`.NET`, `Node.js`, or Full-Stack).<br/>
