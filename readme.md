@@ -6,6 +6,7 @@
 <img src="assets/banner.svg" alt="Krishna Kamol Roy Shuvo - Software Engineer" width="100%" />
 
 <br/>
+<br/>
 
 <img src="assets/facts.svg" alt="Dhaka, Bangladesh. BSc CSE, IUBAT 2026. .NET, Node, Full-Stack. Open to full-time roles." width="880" />
 
@@ -101,6 +102,7 @@ I also do machine learning research. I co-authored a paper published by **Spring
 
 <!-- 7. CONNECT (Clean sign-off + Template Creator CTA — no repeated buttons) -->
 <div align="center"><img src="assets/h-connect.svg" alt="Let's Connect" width="880" /></div>
+<br/>
 <br/>
 <div align="center">
 
