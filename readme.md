@@ -5,6 +5,7 @@
 
 <img src="assets/banner.svg" alt="Krishna Kamol Roy Shuvo - Software Engineer" width="100%" />
 
+<br/>
 
 <img src="assets/facts.svg" alt="Dhaka, Bangladesh. BSc CSE, IUBAT 2026. .NET, Node, Full-Stack. Open to full-time roles." width="880" />
 
@@ -59,11 +60,12 @@ I also do machine learning research. I co-authored a paper published by **Spring
 </table> -->
 
 <br/>
+<br/><br/>
 
 <div align="center"><img src="assets/h-research.svg" alt="Research and Thesis" width="880" /></div>
 
 
-
+<br/>
 
 
 
@@ -77,7 +79,7 @@ I also do machine learning research. I co-authored a paper published by **Spring
 
 <div align="center"><img src="assets/h-stack.svg" alt="Tech Stack" width="880" /></div>
 
-
+<br/>
 <div align="center"><img src="assets/tech-stack.svg" alt="Languages, frameworks, databases, integrations and tools I use" width="880" /></div>
 
 <br/>
@@ -86,7 +88,7 @@ I also do machine learning research. I co-authored a paper published by **Spring
 
 <div align="center"><img src="assets/h-journey.svg" alt="Journey" width="880" /></div>
 
-
+<br/>
 
 | When | What I did |
 | :--- | :--- |
