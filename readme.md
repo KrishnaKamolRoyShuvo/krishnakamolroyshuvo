@@ -31,16 +31,16 @@
 <br/>
 
 
-<div align="center"><img src="assets/h-about.svg" alt="About Me" width="880" /></div>
+<p align="center"><img src="assets/h-about.svg" alt="About Me" width="880" /></p>
 
-<h4><big>Hi, I'm Krishna, a software engineer from Dhaka, Bangladesh.</big></h4>
-
+<p><big>Hi, I'm <b>Krishna</b>, a software engineer from Dhaka, Bangladesh.</big></p>
 
 I build full-stack web apps with **ASP.NET Core** and the **MERN stack**. I enjoy projects with real-time features, maps and payments. I just finished my CSE degree at IUBAT (2026). During my internship at FeroTech Ltd., I designed and built a complete job marketplace on my own.
 
 I also do machine learning research. I co-authored a paper published by **Springer** (ICACCP 2025), and my thesis was on Bangla Sign Language detection.
 
 **I'm open to full-time roles:** Software Engineer, Backend (.NET / Node) and Full-Stack.
+
 
 
 
@@ -113,6 +113,7 @@ Reach out at **[kk.roy.shuvo@gmail.com](mailto:kk.roy.shuvo@gmail.com)** &nbsp;Â
   <img src="assets/gemini-svg.svg" alt="Like this profile? Create yours free" height="58" />
 </a>
 
+<br/>
 <br/>
 
 <img src="assets/footer.svg" alt="Thanks for stopping by" width="100%" />
