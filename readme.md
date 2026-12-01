@@ -33,7 +33,6 @@
 
 <div align="center"><img src="assets/h-about.svg" alt="About Me" width="880" /></div>
 
-<br/>
 
 Hi, I'm **Krishna**, a software engineer from Dhaka, Bangladesh.
 
@@ -43,12 +42,9 @@ I also do machine learning research. I co-authored a paper published by **Spring
 
 **I'm open to full-time roles:** Software Engineer, Backend (.NET / Node) and Full-Stack.
 
-<br/>
+
 
 <!-- <div align="center"><img src="assets/h-projects.svg" alt="Featured Projects" width="880" /></div>
-
-
-
 <table align="center">
 <tr>
 <td align="center" valign="top"><a href="https://github.com/KrishnaKamolRoyShuvo/MicroShift"><img src="assets/card-microshift.svg" alt="MicroShift" width="430" /></a><br/><a href="https://github.com/KrishnaKamolRoyShuvo/MicroShift"><b>Code</b></a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://microshift.onrender.com"><b>Live demo</b></a></td>
@@ -58,7 +54,7 @@ I also do machine learning research. I co-authored a paper published by **Spring
 <td align="center" valign="top"><a href="https://github.com/KrishnaKamolRoyShuvo/Car-Parking-Management-System-ERP"><img src="assets/card-parking.svg" alt="Car Parking Platform" width="430" /></a><br/><a href="https://github.com/KrishnaKamolRoyShuvo/Car-Parking-Management-System-ERP"><b>Code</b></a></td>
 <td align="center" valign="top"><a href="https://github.com/KrishnaKamolRoyShuvo/AI-Powered-Document-Intelligence-System"><img src="assets/card-docai.svg" alt="AI-Powered Document Intelligence System" width="430" /></a><br/><a href="https://github.com/KrishnaKamolRoyShuvo/AI-Powered-Document-Intelligence-System"><b>Code</b></a></td>
 </tr>
-</table>
+</table> -->
 
 <br/>
 
@@ -75,7 +71,7 @@ I also do machine learning research. I co-authored a paper published by **Spring
 <td align="center" valign="top"><a href="https://krishnakamolroyshuvo.github.io/Portfolio/#research"><img src="assets/card-bsl.svg" alt="Bangla Sign Language Detection thesis" width="430" /></a><br/><a href="https://krishnakamolroyshuvo.github.io/Portfolio/#research"><b>Details</b></a></td>
 </tr>
 </table>
-<br/> -->
+<br/>
 
 <div align="center"><img src="assets/h-stack.svg" alt="Tech Stack" width="880" /></div>
 
@@ -101,7 +97,7 @@ I also do machine learning research. I co-authored a paper published by **Spring
 
 <!-- 7. CONNECT (Clean sign-off + Template Creator CTA — no repeated buttons) -->
 <div align="center"><img src="assets/h-connect.svg" alt="Let's Connect" width="880" /></div>
-
+<br/>
 
 <div align="center">
 
