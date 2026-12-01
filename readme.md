@@ -29,18 +29,20 @@
 
 <br/>
 <br/>
-<!-- ... Keep About, Featured Projects, Research & Thesis, Tech Stack, and Journey here ... -->
+
 
 <div align="center"><img src="assets/h-about.svg" alt="About Me" width="880" /></div>
 
+<h4><big>Hi, I'm Krishna, a software engineer from Dhaka, Bangladesh.</big></h4>
 
-Hi, I'm **Krishna**, a software engineer from Dhaka, Bangladesh.
 
 I build full-stack web apps with **ASP.NET Core** and the **MERN stack**. I enjoy projects with real-time features, maps and payments. I just finished my CSE degree at IUBAT (2026). During my internship at FeroTech Ltd., I designed and built a complete job marketplace on my own.
 
 I also do machine learning research. I co-authored a paper published by **Springer** (ICACCP 2025), and my thesis was on Bangla Sign Language detection.
 
 **I'm open to full-time roles:** Software Engineer, Backend (.NET / Node) and Full-Stack.
+
+
 
 
 
