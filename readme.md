@@ -112,7 +112,7 @@ Reach out at **[kk.roy.shuvo@gmail.com](mailto:kk.roy.shuvo@gmail.com)** &nbsp;Â
 <br/>
 <br/>
 
-<a href="https://krishnakamolroyshuvo.github.io/readme-studio/">
+<a href="https://krishnakamolroyshuvo.github.io/readmeprism">
   <img src="assets/gemini-svg.svg" alt="Like this profile? Create yours free" height="58" />
 </a>
 
